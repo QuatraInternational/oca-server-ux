@@ -33,9 +33,9 @@ access to which menus. By itself, Odoo let's you restrict menu's to
 specific groups. This addon adds to ways to further limit menu access
 based on user groups:
 
--  You can block groups to access a specific menu.
--  You can restrict access for a specific group to all menu items except
-   one or more allowed menus.
+- You can block groups to access a specific menu.
+- You can restrict access for a specific group to all menu items except
+  one or more allowed menus.
 
 **Table of contents**
 
@@ -88,13 +88,13 @@ Authors
 Contributors
 ------------
 
--  `Tecnativa <https://www.tecnativa.com>`__:
+- `Tecnativa <https://www.tecnativa.com>`__:
 
-   -  Víctor Martínez
+  - Víctor Martínez
 
--  Dhara Solanki <dhara.solanki@initos.com>
--  Nedas Žilinskas <nedas.zilinskas@avoin.systems>
--  Stefan Rijnhart <stefan@opener.amsterdam>
+- Dhara Solanki <dhara.solanki@initos.com>
+- Nedas Žilinskas <nedas.zilinskas@avoin.systems>
+- Stefan Rijnhart <stefan@opener.amsterdam>
 
 Maintainers
 -----------
